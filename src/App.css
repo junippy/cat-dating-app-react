@@ -1,0 +1,51 @@
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+body{
+  text-align: center;
+  padding: 25px;
+}
+
+.image{
+  width:350px;
+}
+
+.btnsDiv{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  width: 60px;
+  height: auto;
+} 
+
+.results-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.recommended-section {
+  flex: 1;
+  text-align: left;
+}
+
+.selected-section {
+  flex: 1;
+  text-align: left;
+}
+
+.button{
+  width:200px;
+  height:50px;
+  font-size: 20px;
+}
